@@ -6,6 +6,7 @@ extern crate log;
 
 pub mod generic_timer;
 pub mod gic;
+pub mod gicv3;
 pub mod pl011;
 pub mod pl031;
 pub mod psci;
